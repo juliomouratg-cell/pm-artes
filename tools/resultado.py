@@ -41,7 +41,7 @@ def html(d):
 def legenda(d):
     data = dt.date.fromisoformat(d['data']); m = d['premios'][0]; g = grupo(m); n, e = BI[g-1]
     return (f"RESULTADO {d['extracao']} {d['hora']} · {data:%d/%m} ✅\n\nDeu {n} {e} na cabeça (grupo {g:02d}) · milhar {m}\n\n"
-            "Quem acertou comenta 🍀 aqui!\nPalpite da próxima extração no GRUPO, comenta GRUPO que eu te mando o link 👇\n\n"
+            "Quem acertou comenta 🍀 aqui!\nPalpite da próxima extração no grupo: link do grupo na bio 👆 professordamilhar.com\n\n"
             "+18 | Conteúdo informativo. Jogue com responsabilidade.\n#resultado #jogodobicho #" + d['extracao'].lower() + " #riodejaneiro #professordamilhar")
 if __name__ == '__main__':
     d = json.load(open(sys.argv[1])); out = sys.argv[2]
