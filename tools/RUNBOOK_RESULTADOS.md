@@ -31,7 +31,7 @@ Objetivo: pegar o resultado da extração que acabou de sair, gerar o card e age
 4. git add/commit/push e confirme que `https://raw.githubusercontent.com/juliomouratg-cell/pm-artes/main/resultados/RES_...mp4` responde 200.
 5. Metricool no Chrome: `https://app.metricool.com/planner/calendar?blogId=8228123&userId=6479798` (conta jesusitaju69).
    Se cair na tela de login, NÃO tente logar: avise o usuário (notificação) que precisa logar o Metricool no Chrome e pare.
-   Criar publicação → ícone de mídia → "Adicionar vídeo" → aba "A partir do URL" → cole a URL raw → Aceitar (carrega a prévia) → Aceitar.
+   Criar publicação → ícone de mídia → "Adicionar vídeo" → aba "A partir do URL" → clique no campo e DIGITE a URL raw com a ação type (colar/JS/form_input dá erro "O url deve ser um URL válido") → espere ~4 s até aparecer a Pré-visualização → Aceitar.
    FEED x STORY (pra não encher o feed de resultado): só PT (14h20), PTN (18h20) e FEDERAL vão pro FEED como Reel.
    PPT, PTM, PTV e CORUJINHA vão como STORY: no topo do editor clique no seletor de tipo ("REEL ˅", ao lado do ícone do Instagram) e escolha "Story" antes de agendar (confira no screenshot que mudou pra Story).
    Reel: clique na caixa de texto e cole a legenda do .txt. Story: deixe a caixa de texto VAZIA (o Metricool não aceita texto em Story e dá erro "Máximo de caracteres permitido: 0").
