@@ -10,7 +10,7 @@ Objetivo: pegar o resultado da extração que acabou de sair, gerar o card e age
 | PTM | 11h20 | 11h40 |
 | PT | 14h20 | 14h40 |
 | PTV | 16h00 | 16h40 |
-| PTN | 18h20 | 18h40 |
+| PTN | 18h20 (sábado: 19h30, entra na rodada de 21h40) | 18h40 |
 | CORUJINHA | 21h20 | 21h40 |
 | FEDERAL | 19h00 (só quarta e sábado) | junto com a de 21h40 |
 
