@@ -49,5 +49,12 @@ if __name__ == '__main__':
         br = p.chromium.launch(args=['--allow-file-access-from-files']); pg = br.new_page(viewport={'width':1080,'height':1920})
         open('/tmp/res.html','w').write(html(d)); pg.goto('file:///tmp/res.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(200)
         pg.screenshot(path='/tmp/res.png'); br.close()
-    subprocess.run(['ffmpeg','-y','-v','error','-framerate','30','-i','/tmp/res.png','-f','lavfi','-i','anullsrc=r=48000:cl=stereo','-vf','format=yuv420p,loop=-1:1,trim=duration=6','-t','6','-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p','-r','30','-c:a','aac','-shortest','-movflags','+faststart',out], check=True)
+    audio = sys.argv[3] if len(sys.argv) > 3 else None
+    if audio:  # voz do Professor no lugar do audio mudo; card dura ate a fala acabar (min 6 s)
+        dur = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',audio]).decode())
+        T = f"{max(6.0, dur + 0.6):.2f}"
+        asrc = ['-i', audio]; af = ['-af', 'apad']
+    else:
+        T = '6'; asrc = ['-f','lavfi','-i','anullsrc=r=48000:cl=stereo']; af = []
+    subprocess.run(['ffmpeg','-y','-v','error','-framerate','30','-i','/tmp/res.png']+asrc+['-vf','format=yuv420p,loop=-1:1','-t',T]+af+['-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p','-r','30','-c:a','aac','-ar','48000','-ac','2','-movflags','+faststart',out], check=True)
     open(out.replace('.mp4','.txt'),'w').write(legenda(d)); print(out); print(legenda(d))
