@@ -28,7 +28,7 @@ Domingo: o site lista só PT (14h20) e PTV (16h00); nas outras rodadas de doming
 3. Gere o card: crie `resultados/AAAA-MM-DD_EXT.json` no formato
    `{"data":"2026-11-20","extracao":"PTM","hora":"11h20","premios":["0746","9974","4209","7883","6369","9181","440"]}`
    e rode `python3 tools/resultado.py resultados/AAAA-MM-DD_EXT.json resultados/RES_AAAA-MM-DD_EXT.mp4`
-   (gera também o .txt com a legenda). Precisa de playwright+chromium e ffmpeg; instale se faltar.
+   (gera também o .txt com a legenda). Desde 13/12 o card sai com a voz do Professor (tools/voz/acabou-de-sair.m4a, usada sozinha pelo script; o card dura 6 s). Design igual; não mudar. Precisa de playwright+chromium e ffmpeg; instale se faltar.
    Confira o PNG em /tmp/res.png antes de seguir (grupo do 1º deve bater com o site).
 4. git add/commit/push e confirme que `https://raw.githubusercontent.com/juliomouratg-cell/pm-artes/main/resultados/RES_...mp4` responde 200.
 5. Metricool no Chrome: `https://app.metricool.com/planner/calendar?blogId=8228123&userId=6479798` (conta jesusitaju69).

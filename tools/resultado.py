@@ -49,7 +49,7 @@ if __name__ == '__main__':
         br = p.chromium.launch(args=['--allow-file-access-from-files']); pg = br.new_page(viewport={'width':1080,'height':1920})
         open('/tmp/res.html','w').write(html(d)); pg.goto('file:///tmp/res.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(200)
         pg.screenshot(path='/tmp/res.png'); br.close()
-    audio = sys.argv[3] if len(sys.argv) > 3 else None
+    audio = sys.argv[3] if len(sys.argv) > 3 else (H + '/voz/acabou-de-sair.m4a' if os.path.exists(H + '/voz/acabou-de-sair.m4a') else None)
     if audio:  # voz do Professor no lugar do audio mudo; card dura ate a fala acabar (min 6 s)
         dur = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',audio]).decode())
         T = f"{max(6.0, dur + 0.6):.2f}"
