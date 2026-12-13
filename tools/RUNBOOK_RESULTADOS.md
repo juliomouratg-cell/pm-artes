@@ -14,6 +14,8 @@ Objetivo: pegar o resultado da extração que acabou de sair, gerar o card e age
 | CORUJINHA | 21h20 | 21h40 |
 | FEDERAL | 19h00 (só quarta e sábado) | junto com a de 21h40 |
 
+Domingo: o site lista só PT (14h20) e PTV (16h00); nas outras rodadas de domingo não há o que postar. Federal de sábado 12/12 não apareceu no site (sem sorteio).
+
 ## Passos
 1. Repositório `juliomouratg-cell/pm-artes` (precisa de push). Leia `resultados/postados.json` (lista de "AAAA-MM-DD_EXTRACAO" já postados). Descubra qual extração de HOJE já deveria ter saído e ainda não foi postada (pode ser mais de uma se uma rodada anterior falhou; nesse caso faça todas, mais antiga primeiro).
 2. Resultado: no Chrome do usuário (Claude in Chrome), abra uma aba nova em
